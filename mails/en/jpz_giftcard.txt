@@ -1,0 +1,15 @@
+Hi {firstname},
+
+thank you for order {order_name}. Here is your {giftcard_amount} gift card.
+
+Code: {giftcard_code}
+Valid until {giftcard_expire}
+
+The attached PDF is ready to print or forward. Want to add the recipient's name and a message? Do it here:
+{giftcard_url}
+
+How to use it: enter the code in the cart, in the promo code field. It can be used in more than one order until the balance runs out. For now it is valid on the website only, not in our stores, and it is not redeemable for cash.
+
+Keep the code safe like cash: anyone who knows it can use it.
+
+{shop_name} - {shop_url}

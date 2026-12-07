@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your gift card</title>
+</head>
+<body style="margin:0;padding:0;background:#f4f4f4;font-family:Helvetica,Arial,sans-serif;color:#1a1a1a;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f4f4;">
+  <tr><td align="center" style="padding:24px 12px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;">
+      <tr><td align="center" style="padding:28px 24px 8px;">
+        <a href="{shop_url}" style="text-decoration:none;"><img src="{shop_logo}" alt="{shop_name}" style="max-width:200px;height:auto;border:0;"></a>
+      </td></tr>
+      <tr><td style="padding:16px 32px 0;font-size:15px;line-height:1.5;">
+        <p style="margin:0 0 12px;">Hi {firstname},</p>
+        <p style="margin:0 0 20px;">thank you for order {order_name}. Here is your <strong>{giftcard_amount}</strong> gift card.</p>
+      </td></tr>
+      <tr><td align="center" style="padding:0 32px;">
+        <table role="presentation" cellpadding="0" cellspacing="0" style="border:1px solid #1a1a1a;width:100%;">
+          <tr><td align="center" style="padding:16px;">
+            <div style="font-size:12px;color:#6e6e6e;text-transform:uppercase;letter-spacing:1px;">Code</div>
+            <div style="font-family:Menlo,Consolas,monospace;font-size:24px;font-weight:bold;letter-spacing:2px;padding:6px 0;">{giftcard_code}</div>
+            <div style="font-size:13px;color:#6e6e6e;">Valid until {giftcard_expire}</div>
+          </td></tr>
+        </table>
+      </td></tr>
+      <tr><td style="padding:20px 32px 0;font-size:15px;line-height:1.5;">
+        <p style="margin:0 0 16px;">The attached PDF is ready to print or forward. Want to add the recipient's name and a message? Do it here:</p>
+      </td></tr>
+      <tr><td align="center" style="padding:0 32px 20px;">
+        <a href="{giftcard_url}" style="display:inline-block;background:#1a1a1a;color:#ffffff;text-decoration:none;padding:12px 24px;font-size:15px;">Personalise and print</a>
+      </td></tr>
+      <tr><td style="padding:0 32px 28px;font-size:13px;line-height:1.5;color:#444444;">
+        <p style="margin:0 0 10px;">How to use it: enter the code in the cart, in the promo code field. It can be used in more than one order until the balance runs out. For now it is valid on the website only, not in our stores, and it is not redeemable for cash.</p>
+        <p style="margin:0;">Keep the code safe like cash: anyone who knows it can use it.</p>
+      </td></tr>
+      <tr><td align="center" style="padding:16px;border-top:1px solid #eeeeee;font-size:12px;color:#6e6e6e;">
+        <a href="{shop_url}" style="color:#6e6e6e;">{shop_name}</a>
+      </td></tr>
+    </table>
+  </td></tr>
+</table>
+</body>
+</html>

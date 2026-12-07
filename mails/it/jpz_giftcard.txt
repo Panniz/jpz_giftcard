@@ -1,0 +1,15 @@
+Ciao {firstname},
+
+grazie per l'ordine {order_name}. Ecco il tuo buono regalo da {giftcard_amount}.
+
+Codice: {giftcard_code}
+Valido fino al {giftcard_expire}
+
+In allegato trovi il PDF da stampare o inoltrare. Vuoi aggiungere il nome di chi lo riceve e un messaggio? Fallo qui:
+{giftcard_url}
+
+Come si usa: si inserisce il codice nel carrello, nel campo del codice promozionale. Si può usare in più ordini fino a esaurimento del saldo. Per ora vale solo sul sito, non nei negozi, e non è convertibile in denaro.
+
+Custodisci il codice come denaro contante: chi lo conosce può usarlo.
+
+{shop_name} - {shop_url}

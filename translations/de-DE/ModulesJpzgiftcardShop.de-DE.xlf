@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="modules/jpz_giftcard" source-language="en-US" target-language="de-DE" datatype="plaintext">
+    <body>
+      <trans-unit id="1" approved="yes">
+        <source>%amount%, remaining balance %balance%, valid until %date%</source>
+        <target>%amount%, Restguthaben %balance%, gültig bis %date%</target>
+      </trans-unit>
+      <trans-unit id="2" approved="yes">
+        <source>Add the name of the person you are giving it to and a message: they will appear on the PDF. Everything is optional.</source>
+        <target>Fügen Sie den Namen der beschenkten Person und eine Nachricht hinzu: Sie erscheinen auf dem PDF. Alles ist optional.</target>
+      </trans-unit>
+      <trans-unit id="3" approved="yes">
+        <source>Choose the amount</source>
+        <target>Betrag wählen</target>
+      </trans-unit>
+      <trans-unit id="4" approved="yes">
+        <source>Code</source>
+        <target>Code</target>
+      </trans-unit>
+      <trans-unit id="5" approved="yes">
+        <source>Could not save, please try again.</source>
+        <target>Speichern fehlgeschlagen, bitte erneut versuchen.</target>
+      </trans-unit>
+      <trans-unit id="6" approved="yes">
+        <source>Delivered by email with a printable PDF as soon as the payment is confirmed.</source>
+        <target>Kommt per E-Mail mit einem druckbaren PDF, sobald die Zahlung bestätigt ist.</target>
+      </trans-unit>
+      <trans-unit id="7" approved="yes">
+        <source>Discount codes and gift cards cannot be used to buy a gift card.</source>
+        <target>Rabattcodes und Geschenkgutscheine können nicht für den Kauf eines Geschenkgutscheins verwendet werden.</target>
+      </trans-unit>
+      <trans-unit id="8" approved="yes">
+        <source>Download PDF</source>
+        <target>PDF herunterladen</target>
+      </trans-unit>
+      <trans-unit id="9" approved="yes">
+        <source>Enter the code in the cart, in the "promo code" field.</source>
+        <target>Geben Sie den Code im Warenkorb in das Feld für den Gutscheincode ein.</target>
+      </trans-unit>
+      <trans-unit id="10" approved="yes">
+        <source>Expired on %date%</source>
+        <target>Abgelaufen am %date%</target>
+      </trans-unit>
+      <trans-unit id="11" approved="yes">
+        <source>For (recipient)</source>
+        <target>Für (beschenkte Person)</target>
+      </trans-unit>
+      <trans-unit id="12" approved="yes">
+        <source>For now it can only be used on this website, not in our stores. It is not redeemable for cash.</source>
+        <target>Vorerst nur in diesem Online-Shop einlösbar, nicht in unseren Geschäften. Keine Barauszahlung.</target>
+      </trans-unit>
+      <trans-unit id="13" approved="yes">
+        <source>For: %name%</source>
+        <target>Für: %name%</target>
+      </trans-unit>
+      <trans-unit id="14" approved="yes">
+        <source>From</source>
+        <target>Von</target>
+      </trans-unit>
+      <trans-unit id="15" approved="yes">
+        <source>From: %name%</source>
+        <target>Von: %name%</target>
+      </trans-unit>
+      <trans-unit id="16" approved="yes">
+        <source>Gift card</source>
+        <target>Geschenkgutschein</target>
+      </trans-unit>
+      <trans-unit id="17" approved="yes">
+        <source>Gift cards are bought in a separate order, without other products.</source>
+        <target>Gutscheine werden in einer separaten Bestellung ohne andere Artikel gekauft.</target>
+      </trans-unit>
+      <trans-unit id="18" approved="yes">
+        <source>Gift cards in this order</source>
+        <target>Geschenkgutscheine dieser Bestellung</target>
+      </trans-unit>
+      <trans-unit id="19" approved="yes">
+        <source>Gift cards must be bought in a separate order. Please remove either the gift card or the other products from your cart to continue.</source>
+        <target>Geschenkgutscheine werden in einer separaten Bestellung gekauft. Entfernen Sie den Gutschein oder die anderen Artikel aus dem Warenkorb, um fortzufahren.</target>
+      </trans-unit>
+      <trans-unit id="20" approved="yes">
+        <source>How to use it</source>
+        <target>So lösen Sie ihn ein</target>
+      </trans-unit>
+      <trans-unit id="21" approved="yes">
+        <source>It can be used in more than one order until the balance runs out.</source>
+        <target>In mehreren Bestellungen einlösbar, bis das Guthaben aufgebraucht ist.</target>
+      </trans-unit>
+      <trans-unit id="22" approved="yes">
+        <source>Message</source>
+        <target>Nachricht</target>
+      </trans-unit>
+      <trans-unit id="23" approved="yes">
+        <source>Names cannot contain these characters: &lt; &gt; = { }</source>
+        <target>Namen dürfen diese Zeichen nicht enthalten: &lt; &gt; = { }</target>
+      </trans-unit>
+      <trans-unit id="24" approved="yes">
+        <source>Online only for now, not in our stores.</source>
+        <target>Vorerst nur online, nicht in unseren Geschäften.</target>
+      </trans-unit>
+      <trans-unit id="25" approved="yes">
+        <source>Personalise and print</source>
+        <target>Personalisieren und drucken</target>
+      </trans-unit>
+      <trans-unit id="26" approved="yes">
+        <source>Remaining balance: %balance%</source>
+        <target>Restguthaben: %balance%</target>
+      </trans-unit>
+      <trans-unit id="27" approved="yes">
+        <source>Save</source>
+        <target>Speichern</target>
+      </trans-unit>
+      <trans-unit id="28" approved="yes">
+        <source>Saved. Download the PDF to print or forward it.</source>
+        <target>Gespeichert. Laden Sie das PDF zum Ausdrucken oder Weiterleiten herunter.</target>
+      </trans-unit>
+      <trans-unit id="29" approved="yes">
+        <source>This gift card link is not valid or the gift card is no longer active.</source>
+        <target>Der Link ist ungültig oder der Gutschein ist nicht mehr aktiv.</target>
+      </trans-unit>
+      <trans-unit id="30" approved="yes">
+        <source>Up to %max% characters.</source>
+        <target>Höchstens %max% Zeichen.</target>
+      </trans-unit>
+      <trans-unit id="31" approved="yes">
+        <source>Valid for %months% months, usable in more than one order.</source>
+        <target>%months% Monate gültig, in mehreren Bestellungen einlösbar.</target>
+      </trans-unit>
+      <trans-unit id="32" approved="yes">
+        <source>Valid until %date%</source>
+        <target>Gültig bis %date%</target>
+      </trans-unit>
+      <trans-unit id="33" approved="yes">
+        <source>Valid until %date% on %site%. Enter the code in the cart at checkout. It can be used in more than one order until the balance runs out. Not redeemable for cash.</source>
+        <target>Gültig bis %date% auf %site%. Geben Sie den Code beim Bezahlen im Warenkorb ein. In mehreren Bestellungen einlösbar, bis das Guthaben aufgebraucht ist. Keine Barauszahlung.</target>
+      </trans-unit>
+      <trans-unit id="34" approved="yes">
+        <source>We have emailed you the gift card. You can also personalise and download it here:</source>
+        <target>Wir haben Ihnen den Gutschein per E-Mail geschickt. Sie können ihn auch hier personalisieren und herunterladen:</target>
+      </trans-unit>
+      <trans-unit id="35" approved="yes">
+        <source>You will receive the gift card by email, with a printable PDF, as soon as the payment is confirmed.</source>
+        <target>Sie erhalten den Gutschein per E-Mail mit einem druckbaren PDF, sobald die Zahlung bestätigt ist.</target>
+      </trans-unit>
+      <trans-unit id="36" approved="yes">
+        <source>Your %amount% gift card</source>
+        <target>Ihr Geschenkgutschein über %amount%</target>
+      </trans-unit>
+      <trans-unit id="37" approved="yes">
+        <source>Your gift card</source>
+        <target>Ihr Geschenkgutschein</target>
+      </trans-unit>
+      <trans-unit id="38" approved="yes">
+        <source>Your gift card will be emailed to you with a printable PDF as soon as the payment is confirmed. Discount codes do not apply to gift cards.</source>
+        <target>Sie erhalten den Gutschein per E-Mail mit einem druckbaren PDF, sobald die Zahlung bestätigt ist. Rabattcodes gelten nicht für Geschenkgutscheine.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

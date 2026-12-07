@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="modules/jpz_giftcard" source-language="en-US" target-language="it-IT" datatype="plaintext">
+    <body>
+      <trans-unit id="1" approved="yes">
+        <source>%amount%, remaining balance %balance%, valid until %date%</source>
+        <target>%amount%, saldo residuo %balance%, valido fino al %date%</target>
+      </trans-unit>
+      <trans-unit id="2" approved="yes">
+        <source>Add the name of the person you are giving it to and a message: they will appear on the PDF. Everything is optional.</source>
+        <target>Aggiungi il nome di chi lo riceve e un messaggio: compariranno sul PDF. È tutto facoltativo.</target>
+      </trans-unit>
+      <trans-unit id="3" approved="yes">
+        <source>Choose the amount</source>
+        <target>Scegli l'importo</target>
+      </trans-unit>
+      <trans-unit id="4" approved="yes">
+        <source>Code</source>
+        <target>Codice</target>
+      </trans-unit>
+      <trans-unit id="5" approved="yes">
+        <source>Could not save, please try again.</source>
+        <target>Salvataggio non riuscito, riprova.</target>
+      </trans-unit>
+      <trans-unit id="6" approved="yes">
+        <source>Delivered by email with a printable PDF as soon as the payment is confirmed.</source>
+        <target>Arriva per email con un PDF da stampare appena il pagamento è confermato.</target>
+      </trans-unit>
+      <trans-unit id="7" approved="yes">
+        <source>Discount codes and gift cards cannot be used to buy a gift card.</source>
+        <target>Codici sconto e buoni regalo non si possono usare per acquistare un buono regalo.</target>
+      </trans-unit>
+      <trans-unit id="8" approved="yes">
+        <source>Download PDF</source>
+        <target>Scarica il PDF</target>
+      </trans-unit>
+      <trans-unit id="9" approved="yes">
+        <source>Enter the code in the cart, in the "promo code" field.</source>
+        <target>Inserisci il codice nel carrello, nel campo del codice promozionale.</target>
+      </trans-unit>
+      <trans-unit id="10" approved="yes">
+        <source>Expired on %date%</source>
+        <target>Scaduto il %date%</target>
+      </trans-unit>
+      <trans-unit id="11" approved="yes">
+        <source>For (recipient)</source>
+        <target>Per (chi lo riceve)</target>
+      </trans-unit>
+      <trans-unit id="12" approved="yes">
+        <source>For now it can only be used on this website, not in our stores. It is not redeemable for cash.</source>
+        <target>Per ora si può usare solo su questo sito, non nei negozi. Non è convertibile in denaro.</target>
+      </trans-unit>
+      <trans-unit id="13" approved="yes">
+        <source>For: %name%</source>
+        <target>Per: %name%</target>
+      </trans-unit>
+      <trans-unit id="14" approved="yes">
+        <source>From</source>
+        <target>Da parte di</target>
+      </trans-unit>
+      <trans-unit id="15" approved="yes">
+        <source>From: %name%</source>
+        <target>Da: %name%</target>
+      </trans-unit>
+      <trans-unit id="16" approved="yes">
+        <source>Gift card</source>
+        <target>Buono regalo</target>
+      </trans-unit>
+      <trans-unit id="17" approved="yes">
+        <source>Gift cards are bought in a separate order, without other products.</source>
+        <target>Il buono si acquista in un ordine a parte, senza altri prodotti.</target>
+      </trans-unit>
+      <trans-unit id="18" approved="yes">
+        <source>Gift cards in this order</source>
+        <target>Buoni regalo di questo ordine</target>
+      </trans-unit>
+      <trans-unit id="19" approved="yes">
+        <source>Gift cards must be bought in a separate order. Please remove either the gift card or the other products from your cart to continue.</source>
+        <target>Il buono regalo si acquista in un ordine a parte. Per continuare togli dal carrello il buono oppure gli altri prodotti.</target>
+      </trans-unit>
+      <trans-unit id="20" approved="yes">
+        <source>How to use it</source>
+        <target>Come si usa</target>
+      </trans-unit>
+      <trans-unit id="21" approved="yes">
+        <source>It can be used in more than one order until the balance runs out.</source>
+        <target>Si può usare in più ordini fino a esaurimento del saldo.</target>
+      </trans-unit>
+      <trans-unit id="22" approved="yes">
+        <source>Message</source>
+        <target>Messaggio</target>
+      </trans-unit>
+      <trans-unit id="23" approved="yes">
+        <source>Names cannot contain these characters: &lt; &gt; = { }</source>
+        <target>I nomi non possono contenere questi caratteri: &lt; &gt; = { }</target>
+      </trans-unit>
+      <trans-unit id="24" approved="yes">
+        <source>Online only for now, not in our stores.</source>
+        <target>Per ora solo online, non nei negozi.</target>
+      </trans-unit>
+      <trans-unit id="25" approved="yes">
+        <source>Personalise and print</source>
+        <target>Personalizza e stampa</target>
+      </trans-unit>
+      <trans-unit id="26" approved="yes">
+        <source>Remaining balance: %balance%</source>
+        <target>Saldo residuo: %balance%</target>
+      </trans-unit>
+      <trans-unit id="27" approved="yes">
+        <source>Save</source>
+        <target>Salva</target>
+      </trans-unit>
+      <trans-unit id="28" approved="yes">
+        <source>Saved. Download the PDF to print or forward it.</source>
+        <target>Salvato. Scarica il PDF per stamparlo o inoltrarlo.</target>
+      </trans-unit>
+      <trans-unit id="29" approved="yes">
+        <source>This gift card link is not valid or the gift card is no longer active.</source>
+        <target>Il link non è valido oppure il buono non è più attivo.</target>
+      </trans-unit>
+      <trans-unit id="30" approved="yes">
+        <source>Up to %max% characters.</source>
+        <target>Al massimo %max% caratteri.</target>
+      </trans-unit>
+      <trans-unit id="31" approved="yes">
+        <source>Valid for %months% months, usable in more than one order.</source>
+        <target>Vale %months% mesi e si può usare in più ordini.</target>
+      </trans-unit>
+      <trans-unit id="32" approved="yes">
+        <source>Valid until %date%</source>
+        <target>Valido fino al %date%</target>
+      </trans-unit>
+      <trans-unit id="33" approved="yes">
+        <source>Valid until %date% on %site%. Enter the code in the cart at checkout. It can be used in more than one order until the balance runs out. Not redeemable for cash.</source>
+        <target>Valido fino al %date% su %site%. Inserisci il codice nel carrello al momento dell'acquisto. Si può usare in più ordini fino a esaurimento del saldo. Non convertibile in denaro.</target>
+      </trans-unit>
+      <trans-unit id="34" approved="yes">
+        <source>We have emailed you the gift card. You can also personalise and download it here:</source>
+        <target>Ti abbiamo inviato il buono per email. Puoi anche personalizzarlo e scaricarlo qui:</target>
+      </trans-unit>
+      <trans-unit id="35" approved="yes">
+        <source>You will receive the gift card by email, with a printable PDF, as soon as the payment is confirmed.</source>
+        <target>Riceverai il buono per email, con un PDF da stampare, appena il pagamento sarà confermato.</target>
+      </trans-unit>
+      <trans-unit id="36" approved="yes">
+        <source>Your %amount% gift card</source>
+        <target>Il tuo buono regalo da %amount%</target>
+      </trans-unit>
+      <trans-unit id="37" approved="yes">
+        <source>Your gift card</source>
+        <target>Il tuo buono regalo</target>
+      </trans-unit>
+      <trans-unit id="38" approved="yes">
+        <source>Your gift card will be emailed to you with a printable PDF as soon as the payment is confirmed. Discount codes do not apply to gift cards.</source>
+        <target>Riceverai il buono per email, con un PDF da stampare, appena il pagamento sarà confermato. I codici sconto non valgono sui buoni regalo.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

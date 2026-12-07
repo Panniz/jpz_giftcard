@@ -1,0 +1,15 @@
+Hallo {firstname},
+
+vielen Dank für Ihre Bestellung {order_name}. Hier ist Ihr Geschenkgutschein über {giftcard_amount}.
+
+Code: {giftcard_code}
+Gültig bis {giftcard_expire}
+
+Im Anhang finden Sie das PDF zum Ausdrucken oder Weiterleiten. Möchten Sie den Namen der beschenkten Person und eine Nachricht hinzufügen? Hier geht es:
+{giftcard_url}
+
+So lösen Sie ihn ein: Geben Sie den Code im Warenkorb in das Feld für den Gutscheincode ein. Er ist in mehreren Bestellungen einlösbar, bis das Guthaben aufgebraucht ist. Vorerst gilt er nur im Online-Shop, nicht in unseren Geschäften, und ist nicht in bar auszahlbar.
+
+Bewahren Sie den Code wie Bargeld auf: Wer ihn kennt, kann ihn verwenden.
+
+{shop_name} - {shop_url}

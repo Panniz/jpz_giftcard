@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>jpz_giftcard</name>
+    <displayName><![CDATA[JPZ Buoni regalo]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Vende buoni regalo online: a pagamento confermato crea il codice, lo invia con il PDF da regalare e ne tiene il saldo.]]></description>
+    <author><![CDATA[Jacopo Zane]]></author>
+    <tab><![CDATA[pricing_promotion]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+    <limited_countries></limited_countries>
+</module>
